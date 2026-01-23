@@ -1,0 +1,202 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+html, body{
+    max-height: 100%;
+}  
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+/*
+  2. Remove default margin
+*/
+* {
+  margin: 0;
+}
+/*
+  3. Allow percentage-based heights in the application
+*/
+html, body {
+  height: 100%;
+}
+/*
+  Typographic tweaks!
+  4. Add accessible line-height
+  5. Improve text rendering
+*/
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+/*
+  6. Improve media defaults
+*/
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+/*
+  7. Remove built-in form typography styles
+*/
+input, button, textarea, select {
+  font: inherit;
+}
+/*
+  8. Avoid text overflows
+*/
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+/*
+  9. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+/*CSS reset code*/
+/*Fonts that were used in the exercise*/
+@font-face {
+  font-family: 'Kumbh_Sans';
+  src: url(/fonts/Kumbh_Sans/KumbhSans-VariableFont_YOPQ\,wght.ttf);
+}
+/*Basic body code,you can remove overflow if you want to scroll
+through page*/
+body{
+  max-width: 1440px;
+  font-size: 1rem;
+  background-color: hsl(185, 75%, 39%);
+  font-family: 'Kumbh_Sans';
+  height: 100vh;
+  overflow: hidden;
+}
+/*Content code,it refers to web page card*/
+.content{
+   width: 450px;
+   height: 490px;
+   background-color: white;
+   position: relative;
+   z-index: 3;
+   margin: 0 auto;
+   margin-top: -340px;
+   margin-left: 550px;
+   border-radius: 20px;
+}
+/*Left image code*/
+.left-img img{
+  z-index: 1;
+  margin-left: -300px;
+  margin-top: -50px;
+}
+/*Right image code*/
+.right-img img{
+  margin-left: 820px;
+  margin-top: -200px;
+  z-index: 2;
+}
+/*Code for image that is in card*/
+.background-content-img img{
+    width: 450px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+/*Victor's image code*/
+.header-img img{
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    margin-top: -65px;
+    border: 8px solid white;
+    margin-left: 167px;
+}
+/*Code  for Victor's name*/
+.name{
+  display: flex;
+  justify-content: center;
+  margin: 70px;
+}
+/*Code  for Victor's age*/
+.age{
+  color: hsl(227, 10%, 46%);
+   font-weight: 400;
+   margin-left: 10px;
+}
+/*Code  for Victor's residence*/
+.residence{
+  color: hsl(227, 10%, 46%);
+  display: flex;
+  justify-content: center;
+  margin-top: -60px;
+}
+/*Code for hr line*/
+hr{
+  border: none; 
+  height: 2px; 
+  background-color: hsl(227, 10%, 46%); 
+  margin-top: 30px;
+}
+/*Code for account rates*/
+.acc-rates{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  padding-left: 70px;
+  padding-top: 45px;
+}
+/*Code for the numbers of followers*/
+.number-of-followers{
+  font-size: 20px;
+  color: hsl(229, 23%, 23%);
+  font-weight: 700;
+  margin-left: 15px;
+}
+/*Code for first unit*/
+.unit{
+  color: hsl(227, 10%, 46%);
+}
+/*Code for the number of likes*/
+.numbers-of-likes{
+  font-size: 20px;
+  color: hsl(229, 23%, 23%);
+  font-weight: 700;
+  margin-left: 5px;
+}
+/*Code for the second unit*/
+.second-unit{
+   color: hsl(227, 10%, 46%);
+   margin-left: 10px;
+}
+/*Code for the number of photos*/
+.numbers-of-photos{
+  font-size: 20px;
+  color: hsl(229, 23%, 23%);
+  font-weight: 700;
+  margin-left: 5px;
+}
+/*Code for the third unit*/
+.third-unit{
+   color: hsl(227, 10%, 46%);
+}
+/*Code for attribution div*/
+.attribution{
+  color: white;
+  font-weight: 700;
+  font-size: 10px;
+  margin-top: 25px;
+  margin-left: 40px;
+}
+/*Code for the attribution links**/
+.attribution a{
+  color: black;
+  transition: 0.3;
+  cursor: pointer;
+  text-decoration: none;
+}
+/*Code for the attribution links hover effect*/
+.attribution a:hover{
+  color: red;
+  transition: 0.3;
+  cursor: pointer;
+}
